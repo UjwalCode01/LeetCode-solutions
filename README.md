@@ -325,6 +325,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0911-online-election](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0911-online-election) |
 | [0912-sort-an-array](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0912-sort-an-array) |
 | [0915-partition-array-into-disjoint-intervals](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0915-partition-array-into-disjoint-intervals) |
+| [0916-word-subsets](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0916-word-subsets) |
 | [2736-maximum-sum-queries](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/2736-maximum-sum-queries) |
 ## String
 |  |
@@ -416,6 +417,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0899-orderly-queue](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0899-orderly-queue) |
 | [0903-valid-permutations-for-di-sequence](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0903-valid-permutations-for-di-sequence) |
 | [0906-super-palindromes](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0906-super-palindromes) |
+| [0916-word-subsets](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0916-word-subsets) |
 ## Backtracking
 |  |
 | ------- |
@@ -904,6 +906,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0895-maximum-frequency-stack](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0895-maximum-frequency-stack) |
 | [0904-fruit-into-baskets](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0904-fruit-into-baskets) |
 | [0911-online-election](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0911-online-election) |
+| [0916-word-subsets](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0916-word-subsets) |
 ## Reservoir Sampling
 |  |
 | ------- |
