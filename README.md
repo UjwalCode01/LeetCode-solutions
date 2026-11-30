@@ -647,6 +647,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0899-orderly-queue](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0899-orderly-queue) |
 | [0906-super-palindromes](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0906-super-palindromes) |
 | [0913-cat-and-mouse](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0913-cat-and-mouse) |
+| [0920-number-of-music-playlists](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0920-number-of-music-playlists) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -719,6 +720,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0903-valid-permutations-for-di-sequence](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0903-valid-permutations-for-di-sequence) |
 | [0913-cat-and-mouse](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0913-cat-and-mouse) |
 | [0918-maximum-sum-circular-subarray](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0918-maximum-sum-circular-subarray) |
+| [0920-number-of-music-playlists](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0920-number-of-music-playlists) |
 ## Knapsack Problem
 |  |
 | ------- |
@@ -1355,6 +1357,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0458-poor-pigs](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0458-poor-pigs) |
+| [0920-number-of-music-playlists](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0920-number-of-music-playlists) |
 ## Cartesian Tree
 |  |
 | ------- |
