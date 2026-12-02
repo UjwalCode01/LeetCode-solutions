@@ -426,6 +426,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0916-word-subsets](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0916-word-subsets) |
 | [0917-reverse-only-letters](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0917-reverse-only-letters) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0921-minimum-add-to-make-parentheses-valid) |
+| [0925-long-pressed-name](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0925-long-pressed-name) |
 ## Backtracking
 |  |
 | ------- |
@@ -996,6 +997,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0917-reverse-only-letters](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0917-reverse-only-letters) |
 | [0922-sort-array-by-parity-ii](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0922-sort-array-by-parity-ii) |
 | [0923-3sum-with-multiplicity](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0923-3sum-with-multiplicity) |
+| [0925-long-pressed-name](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0925-long-pressed-name) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
