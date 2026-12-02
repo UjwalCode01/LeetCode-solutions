@@ -331,6 +331,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0916-word-subsets](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0916-word-subsets) |
 | [0918-maximum-sum-circular-subarray](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0918-maximum-sum-circular-subarray) |
 | [0922-sort-array-by-parity-ii](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0922-sort-array-by-parity-ii) |
+| [0923-3sum-with-multiplicity](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0923-3sum-with-multiplicity) |
 | [2736-maximum-sum-queries](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/2736-maximum-sum-queries) |
 ## String
 |  |
@@ -922,6 +923,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0904-fruit-into-baskets](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0904-fruit-into-baskets) |
 | [0911-online-election](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0911-online-election) |
 | [0916-word-subsets](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0916-word-subsets) |
+| [0923-3sum-with-multiplicity](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0923-3sum-with-multiplicity) |
 ## Reservoir Sampling
 |  |
 | ------- |
@@ -993,6 +995,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0905-sort-array-by-parity](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0905-sort-array-by-parity) |
 | [0917-reverse-only-letters](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0917-reverse-only-letters) |
 | [0922-sort-array-by-parity-ii](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0922-sort-array-by-parity-ii) |
+| [0923-3sum-with-multiplicity](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0923-3sum-with-multiplicity) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
@@ -1093,6 +1096,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0905-sort-array-by-parity](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0905-sort-array-by-parity) |
 | [0912-sort-an-array](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0912-sort-an-array) |
 | [0922-sort-array-by-parity-ii](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0922-sort-array-by-parity-ii) |
+| [0923-3sum-with-multiplicity](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0923-3sum-with-multiplicity) |
 | [2736-maximum-sum-queries](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/2736-maximum-sum-queries) |
 ## Counting
 |  |
@@ -1105,6 +1109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0819-most-common-word](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0819-most-common-word) |
 | [0884-uncommon-words-from-two-sentences](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0884-uncommon-words-from-two-sentences) |
 | [0900-rle-iterator](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0900-rle-iterator) |
+| [0923-3sum-with-multiplicity](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0923-3sum-with-multiplicity) |
 ## Database
 |  |
 | ------- |
