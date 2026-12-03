@@ -332,6 +332,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0918-maximum-sum-circular-subarray](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0918-maximum-sum-circular-subarray) |
 | [0922-sort-array-by-parity-ii](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0922-sort-array-by-parity-ii) |
 | [0923-3sum-with-multiplicity](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0923-3sum-with-multiplicity) |
+| [0927-three-equal-parts](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0927-three-equal-parts) |
 | [2736-maximum-sum-queries](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/2736-maximum-sum-queries) |
 ## String
 |  |
@@ -652,6 +653,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0906-super-palindromes](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0906-super-palindromes) |
 | [0913-cat-and-mouse](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0913-cat-and-mouse) |
 | [0920-number-of-music-playlists](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0920-number-of-music-playlists) |
+| [0927-three-equal-parts](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0927-three-equal-parts) |
 ## Dynamic Programming
 |  |
 | ------- |
