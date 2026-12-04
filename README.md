@@ -497,6 +497,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0641-design-circular-deque](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0641-design-circular-deque) |
 | [0649-dota2-senate](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0649-dota2-senate) |
 | [0918-maximum-sum-circular-subarray](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0918-maximum-sum-circular-subarray) |
+| [0933-number-of-recent-calls](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0933-number-of-recent-calls) |
 ## Sliding Window
 |  |
 | ------- |
@@ -1300,6 +1301,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0901-online-stock-span](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0901-online-stock-span) |
 | [0911-online-election](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0911-online-election) |
 | [0919-complete-binary-tree-inserter](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0919-complete-binary-tree-inserter) |
+| [0933-number-of-recent-calls](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0933-number-of-recent-calls) |
 ## Bitmask
 |  |
 | ------- |
@@ -1366,6 +1368,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0352-data-stream-as-disjoint-intervals](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0352-data-stream-as-disjoint-intervals) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0703-kth-largest-element-in-a-stream) |
 | [0901-online-stock-span](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0901-online-stock-span) |
+| [0933-number-of-recent-calls](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0933-number-of-recent-calls) |
 ## Bézout's Lemma
 |  |
 | ------- |
