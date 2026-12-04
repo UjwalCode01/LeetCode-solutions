@@ -438,6 +438,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [0925-long-pressed-name](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0925-long-pressed-name) |
 | [0929-unique-email-addresses](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0929-unique-email-addresses) |
+| [0936-stamping-the-sequence](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0936-stamping-the-sequence) |
 ## Backtracking
 |  |
 | ------- |
@@ -502,6 +503,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0649-dota2-senate](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0649-dota2-senate) |
 | [0918-maximum-sum-circular-subarray](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0918-maximum-sum-circular-subarray) |
 | [0933-number-of-recent-calls](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0933-number-of-recent-calls) |
+| [0936-stamping-the-sequence](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0936-stamping-the-sequence) |
 ## Sliding Window
 |  |
 | ------- |
@@ -803,6 +805,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0897-increasing-order-search-tree](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0897-increasing-order-search-tree) |
 | [0901-online-stock-span](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0901-online-stock-span) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0921-minimum-add-to-make-parentheses-valid) |
+| [0936-stamping-the-sequence](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0936-stamping-the-sequence) |
 | [2736-maximum-sum-queries](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/2736-maximum-sum-queries) |
 ## Greedy
 |  |
@@ -832,6 +835,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0860-lemonade-change](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0860-lemonade-change) |
 | [0881-boats-to-save-people](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0881-boats-to-save-people) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0921-minimum-add-to-make-parentheses-valid) |
+| [0936-stamping-the-sequence](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0936-stamping-the-sequence) |
 ## Monotonic Stack
 |  |
 | ------- |
