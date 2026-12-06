@@ -346,6 +346,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0931-minimum-falling-path-sum](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0931-minimum-falling-path-sum) |
 | [0934-shortest-bridge](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0934-shortest-bridge) |
 | [0937-reorder-data-in-log-files](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0937-reorder-data-in-log-files) |
+| [0939-minimum-area-rectangle](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0939-minimum-area-rectangle) |
 | [2736-maximum-sum-queries](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/2736-maximum-sum-queries) |
 ## String
 |  |
@@ -675,6 +676,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0913-cat-and-mouse](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0913-cat-and-mouse) |
 | [0920-number-of-music-playlists](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0920-number-of-music-playlists) |
 | [0927-three-equal-parts](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0927-three-equal-parts) |
+| [0939-minimum-area-rectangle](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0939-minimum-area-rectangle) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -954,6 +956,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0928-minimize-malware-spread-ii](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0928-minimize-malware-spread-ii) |
 | [0929-unique-email-addresses](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0929-unique-email-addresses) |
 | [0930-binary-subarrays-with-sum](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0930-binary-subarrays-with-sum) |
+| [0939-minimum-area-rectangle](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0939-minimum-area-rectangle) |
 ## Reservoir Sampling
 |  |
 | ------- |
@@ -1084,6 +1087,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0858-mirror-reflection](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0858-mirror-reflection) |
 | [0883-projection-area-of-3d-shapes](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0883-projection-area-of-3d-shapes) |
 | [0892-surface-area-of-3d-shapes](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0892-surface-area-of-3d-shapes) |
+| [0939-minimum-area-rectangle](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0939-minimum-area-rectangle) |
 ## Sorting
 |  |
 | ------- |
@@ -1130,6 +1134,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0922-sort-array-by-parity-ii](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0922-sort-array-by-parity-ii) |
 | [0923-3sum-with-multiplicity](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0923-3sum-with-multiplicity) |
 | [0937-reorder-data-in-log-files](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0937-reorder-data-in-log-files) |
+| [0939-minimum-area-rectangle](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0939-minimum-area-rectangle) |
 | [2736-maximum-sum-queries](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/2736-maximum-sum-queries) |
 ## Counting
 |  |
