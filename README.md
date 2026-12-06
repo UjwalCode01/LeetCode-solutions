@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0894-all-possible-full-binary-trees](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0894-all-possible-full-binary-trees) |
 | [0897-increasing-order-search-tree](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0897-increasing-order-search-tree) |
 | [0919-complete-binary-tree-inserter](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0919-complete-binary-tree-inserter) |
+| [0938-range-sum-of-bst](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0938-range-sum-of-bst) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -95,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0897-increasing-order-search-tree](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0897-increasing-order-search-tree) |
 | [0928-minimize-malware-spread-ii](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0928-minimize-malware-spread-ii) |
 | [0934-shortest-bridge](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0934-shortest-bridge) |
+| [0938-range-sum-of-bst](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0938-range-sum-of-bst) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -172,6 +174,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0894-all-possible-full-binary-trees](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0894-all-possible-full-binary-trees) |
 | [0897-increasing-order-search-tree](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0897-increasing-order-search-tree) |
 | [0919-complete-binary-tree-inserter](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0919-complete-binary-tree-inserter) |
+| [0938-range-sum-of-bst](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0938-range-sum-of-bst) |
 ## Array
 |  |
 | ------- |
@@ -1263,6 +1266,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0700-search-in-a-binary-search-tree](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0700-search-in-a-binary-search-tree) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0703-kth-largest-element-in-a-stream) |
 | [0897-increasing-order-search-tree](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0897-increasing-order-search-tree) |
+| [0938-range-sum-of-bst](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0938-range-sum-of-bst) |
 ## Binary Indexed Tree
 |  |
 | ------- |
