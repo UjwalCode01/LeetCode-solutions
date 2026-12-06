@@ -445,6 +445,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0929-unique-email-addresses](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0929-unique-email-addresses) |
 | [0936-stamping-the-sequence](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0936-stamping-the-sequence) |
 | [0937-reorder-data-in-log-files](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0937-reorder-data-in-log-files) |
+| [0940-distinct-subsequences-ii](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0940-distinct-subsequences-ii) |
 ## Backtracking
 |  |
 | ------- |
@@ -751,6 +752,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0918-maximum-sum-circular-subarray](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0918-maximum-sum-circular-subarray) |
 | [0920-number-of-music-playlists](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0920-number-of-music-playlists) |
 | [0931-minimum-falling-path-sum](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0931-minimum-falling-path-sum) |
+| [0940-distinct-subsequences-ii](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0940-distinct-subsequences-ii) |
 ## Knapsack Problem
 |  |
 | ------- |
