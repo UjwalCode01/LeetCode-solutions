@@ -348,6 +348,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0937-reorder-data-in-log-files](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0937-reorder-data-in-log-files) |
 | [0939-minimum-area-rectangle](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0939-minimum-area-rectangle) |
 | [0941-valid-mountain-array](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0941-valid-mountain-array) |
+| [0942-di-string-match](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0942-di-string-match) |
 | [2736-maximum-sum-queries](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/2736-maximum-sum-queries) |
 ## String
 |  |
@@ -447,6 +448,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0936-stamping-the-sequence](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0936-stamping-the-sequence) |
 | [0937-reorder-data-in-log-files](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0937-reorder-data-in-log-files) |
 | [0940-distinct-subsequences-ii](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0940-distinct-subsequences-ii) |
+| [0942-di-string-match](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0942-di-string-match) |
 ## Backtracking
 |  |
 | ------- |
@@ -846,6 +848,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0881-boats-to-save-people](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0881-boats-to-save-people) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [0936-stamping-the-sequence](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0936-stamping-the-sequence) |
+| [0942-di-string-match](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0942-di-string-match) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -1034,6 +1037,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0922-sort-array-by-parity-ii](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0922-sort-array-by-parity-ii) |
 | [0923-3sum-with-multiplicity](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0923-3sum-with-multiplicity) |
 | [0925-long-pressed-name](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0925-long-pressed-name) |
+| [0942-di-string-match](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0942-di-string-match) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
