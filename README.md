@@ -349,6 +349,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0939-minimum-area-rectangle](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0939-minimum-area-rectangle) |
 | [0941-valid-mountain-array](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0941-valid-mountain-array) |
 | [0942-di-string-match](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0942-di-string-match) |
+| [0944-delete-columns-to-make-sorted](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0944-delete-columns-to-make-sorted) |
 | [2736-maximum-sum-queries](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/2736-maximum-sum-queries) |
 ## String
 |  |
@@ -449,6 +450,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0937-reorder-data-in-log-files](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0937-reorder-data-in-log-files) |
 | [0940-distinct-subsequences-ii](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0940-distinct-subsequences-ii) |
 | [0942-di-string-match](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0942-di-string-match) |
+| [0944-delete-columns-to-make-sorted](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0944-delete-columns-to-make-sorted) |
 ## Backtracking
 |  |
 | ------- |
@@ -1302,6 +1304,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0300-longest-increasing-subsequence](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0300-longest-increasing-subsequence) |
 | [0646-maximum-length-of-pair-chain](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0646-maximum-length-of-pair-chain) |
 | [0673-number-of-longest-increasing-subsequence](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0673-number-of-longest-increasing-subsequence) |
+| [0944-delete-columns-to-make-sorted](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0944-delete-columns-to-make-sorted) |
 ## Design
 |  |
 | ------- |
