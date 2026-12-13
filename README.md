@@ -359,6 +359,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0948-bag-of-tokens](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0948-bag-of-tokens) |
 | [0949-largest-time-for-given-digits](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0949-largest-time-for-given-digits) |
 | [0950-reveal-cards-in-increasing-order](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0950-reveal-cards-in-increasing-order) |
+| [0952-largest-component-size-by-common-factor](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0952-largest-component-size-by-common-factor) |
 | [2736-maximum-sum-queries](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/2736-maximum-sum-queries) |
 ## String
 |  |
@@ -695,6 +696,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0920-number-of-music-playlists](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0920-number-of-music-playlists) |
 | [0927-three-equal-parts](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0927-three-equal-parts) |
 | [0939-minimum-area-rectangle](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0939-minimum-area-rectangle) |
+| [0952-largest-component-size-by-common-factor](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0952-largest-component-size-by-common-factor) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -983,6 +985,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0930-binary-subarrays-with-sum](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0930-binary-subarrays-with-sum) |
 | [0939-minimum-area-rectangle](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0939-minimum-area-rectangle) |
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0947-most-stones-removed-with-same-row-or-column) |
+| [0952-largest-component-size-by-common-factor](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0952-largest-component-size-by-common-factor) |
 ## Reservoir Sampling
 |  |
 | ------- |
@@ -1218,6 +1221,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0886-possible-bipartition](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0886-possible-bipartition) |
 | [0928-minimize-malware-spread-ii](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0928-minimize-malware-spread-ii) |
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0947-most-stones-removed-with-same-row-or-column) |
+| [0952-largest-component-size-by-common-factor](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0952-largest-component-size-by-common-factor) |
 ## Graph Theory
 |  |
 | ------- |
@@ -1370,6 +1374,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0258-add-digits](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0258-add-digits) |
 | [0858-mirror-reflection](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0858-mirror-reflection) |
 | [0866-prime-palindrome](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0866-prime-palindrome) |
+| [0952-largest-component-size-by-common-factor](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0952-largest-component-size-by-common-factor) |
 ## Binary Lifting
 |  |
 | ------- |
@@ -1594,4 +1599,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0912-sort-an-array](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0912-sort-an-array) |
+## Prime Factorization
+|  |
+| ------- |
+| [0952-largest-component-size-by-common-factor](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0952-largest-component-size-by-common-factor) |
 <!---LeetCode Topics End-->
