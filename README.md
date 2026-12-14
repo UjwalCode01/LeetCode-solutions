@@ -360,6 +360,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0949-largest-time-for-given-digits](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0949-largest-time-for-given-digits) |
 | [0950-reveal-cards-in-increasing-order](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0950-reveal-cards-in-increasing-order) |
 | [0952-largest-component-size-by-common-factor](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0952-largest-component-size-by-common-factor) |
+| [0954-array-of-doubled-pairs](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0954-array-of-doubled-pairs) |
 | [2736-maximum-sum-queries](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/2736-maximum-sum-queries) |
 ## String
 |  |
@@ -870,6 +871,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0942-di-string-match](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0942-di-string-match) |
 | [0945-minimum-increment-to-make-array-unique](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0945-minimum-increment-to-make-array-unique) |
 | [0948-bag-of-tokens](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0948-bag-of-tokens) |
+| [0954-array-of-doubled-pairs](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0954-array-of-doubled-pairs) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -986,6 +988,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0939-minimum-area-rectangle](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0939-minimum-area-rectangle) |
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0947-most-stones-removed-with-same-row-or-column) |
 | [0952-largest-component-size-by-common-factor](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0952-largest-component-size-by-common-factor) |
+| [0954-array-of-doubled-pairs](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0954-array-of-doubled-pairs) |
 ## Reservoir Sampling
 |  |
 | ------- |
@@ -1169,6 +1172,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0945-minimum-increment-to-make-array-unique](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0945-minimum-increment-to-make-array-unique) |
 | [0948-bag-of-tokens](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0948-bag-of-tokens) |
 | [0950-reveal-cards-in-increasing-order](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0950-reveal-cards-in-increasing-order) |
+| [0954-array-of-doubled-pairs](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0954-array-of-doubled-pairs) |
 | [2736-maximum-sum-queries](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/2736-maximum-sum-queries) |
 ## Counting
 |  |
