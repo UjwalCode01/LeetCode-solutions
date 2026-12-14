@@ -362,6 +362,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0952-largest-component-size-by-common-factor](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0952-largest-component-size-by-common-factor) |
 | [0954-array-of-doubled-pairs](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0954-array-of-doubled-pairs) |
 | [0955-delete-columns-to-make-sorted-ii](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0955-delete-columns-to-make-sorted-ii) |
+| [0956-tallest-billboard](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0956-tallest-billboard) |
 | [2736-maximum-sum-queries](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/2736-maximum-sum-queries) |
 ## String
 |  |
@@ -775,6 +776,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0920-number-of-music-playlists](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0920-number-of-music-playlists) |
 | [0931-minimum-falling-path-sum](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0931-minimum-falling-path-sum) |
 | [0940-distinct-subsequences-ii](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0940-distinct-subsequences-ii) |
+| [0956-tallest-billboard](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0956-tallest-billboard) |
 ## Knapsack Problem
 |  |
 | ------- |
@@ -784,12 +786,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0494-target-sum](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0494-target-sum) |
 | [0518-coin-change-ii](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0518-coin-change-ii) |
 | [0879-profitable-schemes](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0879-profitable-schemes) |
+| [0956-tallest-billboard](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0956-tallest-billboard) |
 ## 0-1 Knapsack
 |  |
 | ------- |
 | [0474-ones-and-zeroes](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0474-ones-and-zeroes) |
 | [0494-target-sum](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0494-target-sum) |
 | [0879-profitable-schemes](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0879-profitable-schemes) |
+| [0956-tallest-billboard](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0956-tallest-billboard) |
 ## Simulation
 |  |
 | ------- |
@@ -1540,6 +1544,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0805-split-array-with-same-average](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0805-split-array-with-same-average) |
+| [0956-tallest-billboard](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0956-tallest-billboard) |
 ## Impartial Game
 |  |
 | ------- |
