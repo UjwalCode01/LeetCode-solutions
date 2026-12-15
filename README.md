@@ -370,6 +370,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0956-tallest-billboard](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0956-tallest-billboard) |
 | [0957-prison-cells-after-n-days](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0957-prison-cells-after-n-days) |
 | [0959-regions-cut-by-slashes](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0959-regions-cut-by-slashes) |
+| [0960-delete-columns-to-make-sorted-iii](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0960-delete-columns-to-make-sorted-iii) |
 | [2736-maximum-sum-queries](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/2736-maximum-sum-queries) |
 ## String
 |  |
@@ -473,6 +474,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0944-delete-columns-to-make-sorted](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0944-delete-columns-to-make-sorted) |
 | [0949-largest-time-for-given-digits](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0949-largest-time-for-given-digits) |
 | [0955-delete-columns-to-make-sorted-ii](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0955-delete-columns-to-make-sorted-ii) |
+| [0960-delete-columns-to-make-sorted-iii](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0960-delete-columns-to-make-sorted-iii) |
 ## Backtracking
 |  |
 | ------- |
@@ -786,6 +788,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0931-minimum-falling-path-sum](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0931-minimum-falling-path-sum) |
 | [0940-distinct-subsequences-ii](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0940-distinct-subsequences-ii) |
 | [0956-tallest-billboard](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0956-tallest-billboard) |
+| [0960-delete-columns-to-make-sorted-iii](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0960-delete-columns-to-make-sorted-iii) |
 ## Knapsack Problem
 |  |
 | ------- |
