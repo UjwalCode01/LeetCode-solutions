@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0938-range-sum-of-bst](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0938-range-sum-of-bst) |
 | [0951-flip-equivalent-binary-trees](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0951-flip-equivalent-binary-trees) |
 | [0958-check-completeness-of-a-binary-tree](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0958-check-completeness-of-a-binary-tree) |
+| [0968-binary-tree-cameras](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0968-binary-tree-cameras) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -102,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0947-most-stones-removed-with-same-row-or-column) |
 | [0951-flip-equivalent-binary-trees](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0951-flip-equivalent-binary-trees) |
 | [0959-regions-cut-by-slashes](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0959-regions-cut-by-slashes) |
+| [0968-binary-tree-cameras](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0968-binary-tree-cameras) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -185,6 +187,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0938-range-sum-of-bst](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0938-range-sum-of-bst) |
 | [0951-flip-equivalent-binary-trees](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0951-flip-equivalent-binary-trees) |
 | [0958-check-completeness-of-a-binary-tree](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0958-check-completeness-of-a-binary-tree) |
+| [0968-binary-tree-cameras](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0968-binary-tree-cameras) |
 ## Array
 |  |
 | ------- |
@@ -796,6 +799,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0940-distinct-subsequences-ii](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0940-distinct-subsequences-ii) |
 | [0956-tallest-billboard](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0956-tallest-billboard) |
 | [0960-delete-columns-to-make-sorted-iii](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0960-delete-columns-to-make-sorted-iii) |
+| [0968-binary-tree-cameras](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0968-binary-tree-cameras) |
 ## Knapsack Problem
 |  |
 | ------- |
@@ -1303,6 +1307,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0563-binary-tree-tilt](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0563-binary-tree-tilt) |
 | [0687-longest-univalue-path](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0687-longest-univalue-path) |
 | [0834-sum-of-distances-in-tree](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0834-sum-of-distances-in-tree) |
+| [0968-binary-tree-cameras](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0968-binary-tree-cameras) |
 ## Interactive
 |  |
 | ------- |
