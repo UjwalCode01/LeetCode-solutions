@@ -43,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0951-flip-equivalent-binary-trees](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0951-flip-equivalent-binary-trees) |
 | [0958-check-completeness-of-a-binary-tree](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0958-check-completeness-of-a-binary-tree) |
 | [0968-binary-tree-cameras](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0968-binary-tree-cameras) |
+| [0971-flip-binary-tree-to-match-preorder-traversal](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0971-flip-binary-tree-to-match-preorder-traversal) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -104,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0951-flip-equivalent-binary-trees](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0951-flip-equivalent-binary-trees) |
 | [0959-regions-cut-by-slashes](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0959-regions-cut-by-slashes) |
 | [0968-binary-tree-cameras](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0968-binary-tree-cameras) |
+| [0971-flip-binary-tree-to-match-preorder-traversal](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0971-flip-binary-tree-to-match-preorder-traversal) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -188,6 +190,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0951-flip-equivalent-binary-trees](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0951-flip-equivalent-binary-trees) |
 | [0958-check-completeness-of-a-binary-tree](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0958-check-completeness-of-a-binary-tree) |
 | [0968-binary-tree-cameras](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0968-binary-tree-cameras) |
+| [0971-flip-binary-tree-to-match-preorder-traversal](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0971-flip-binary-tree-to-match-preorder-traversal) |
 ## Array
 |  |
 | ------- |
