@@ -382,6 +382,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0963-minimum-area-rectangle-ii](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0963-minimum-area-rectangle-ii) |
 | [0966-vowel-spellchecker](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0966-vowel-spellchecker) |
 | [0969-pancake-sorting](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0969-pancake-sorting) |
+| [0974-subarray-sums-divisible-by-k](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0974-subarray-sums-divisible-by-k) |
 | [2736-maximum-sum-queries](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/2736-maximum-sum-queries) |
 ## String
 |  |
@@ -1034,6 +1035,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0963-minimum-area-rectangle-ii](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0963-minimum-area-rectangle-ii) |
 | [0966-vowel-spellchecker](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0966-vowel-spellchecker) |
 | [0970-powerful-integers](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0970-powerful-integers) |
+| [0974-subarray-sums-divisible-by-k](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0974-subarray-sums-divisible-by-k) |
 ## Reservoir Sampling
 |  |
 | ------- |
@@ -1053,6 +1055,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0848-shifting-letters](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0848-shifting-letters) |
 | [0903-valid-permutations-for-di-sequence](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0903-valid-permutations-for-di-sequence) |
 | [0930-binary-subarrays-with-sum](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0930-binary-subarrays-with-sum) |
+| [0974-subarray-sums-divisible-by-k](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0974-subarray-sums-divisible-by-k) |
 ## Ordered Set
 |  |
 | ------- |
