@@ -383,6 +383,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0966-vowel-spellchecker](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0966-vowel-spellchecker) |
 | [0969-pancake-sorting](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0969-pancake-sorting) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0974-subarray-sums-divisible-by-k) |
+| [0978-longest-turbulent-subarray](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0978-longest-turbulent-subarray) |
 | [2736-maximum-sum-queries](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/2736-maximum-sum-queries) |
 ## String
 |  |
@@ -570,6 +571,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0837-new-21-game](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0837-new-21-game) |
 | [0904-fruit-into-baskets](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0904-fruit-into-baskets) |
 | [0930-binary-subarrays-with-sum](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0930-binary-subarrays-with-sum) |
+| [0978-longest-turbulent-subarray](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0978-longest-turbulent-subarray) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -808,6 +810,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0956-tallest-billboard](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0956-tallest-billboard) |
 | [0960-delete-columns-to-make-sorted-iii](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0960-delete-columns-to-make-sorted-iii) |
 | [0968-binary-tree-cameras](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0968-binary-tree-cameras) |
+| [0978-longest-turbulent-subarray](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0978-longest-turbulent-subarray) |
 ## Knapsack Problem
 |  |
 | ------- |
