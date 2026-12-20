@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0958-check-completeness-of-a-binary-tree](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0958-check-completeness-of-a-binary-tree) |
 | [0968-binary-tree-cameras](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0968-binary-tree-cameras) |
 | [0971-flip-binary-tree-to-match-preorder-traversal](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0971-flip-binary-tree-to-match-preorder-traversal) |
+| [0979-distribute-coins-in-binary-tree](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0979-distribute-coins-in-binary-tree) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -106,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0959-regions-cut-by-slashes](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0959-regions-cut-by-slashes) |
 | [0968-binary-tree-cameras](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0968-binary-tree-cameras) |
 | [0971-flip-binary-tree-to-match-preorder-traversal](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0971-flip-binary-tree-to-match-preorder-traversal) |
+| [0979-distribute-coins-in-binary-tree](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0979-distribute-coins-in-binary-tree) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -191,6 +193,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0958-check-completeness-of-a-binary-tree](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0958-check-completeness-of-a-binary-tree) |
 | [0968-binary-tree-cameras](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0968-binary-tree-cameras) |
 | [0971-flip-binary-tree-to-match-preorder-traversal](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0971-flip-binary-tree-to-match-preorder-traversal) |
+| [0979-distribute-coins-in-binary-tree](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0979-distribute-coins-in-binary-tree) |
 ## Array
 |  |
 | ------- |
@@ -1325,6 +1328,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0687-longest-univalue-path](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0687-longest-univalue-path) |
 | [0834-sum-of-distances-in-tree](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0834-sum-of-distances-in-tree) |
 | [0968-binary-tree-cameras](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0968-binary-tree-cameras) |
+| [0979-distribute-coins-in-binary-tree](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0979-distribute-coins-in-binary-tree) |
 ## Interactive
 |  |
 | ------- |
