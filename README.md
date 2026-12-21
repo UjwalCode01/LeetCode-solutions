@@ -389,6 +389,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0978-longest-turbulent-subarray](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0978-longest-turbulent-subarray) |
 | [0980-unique-paths-iii](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0980-unique-paths-iii) |
 | [0982-triples-with-bitwise-and-equal-to-zero](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0982-triples-with-bitwise-and-equal-to-zero) |
+| [0983-minimum-cost-for-tickets](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0983-minimum-cost-for-tickets) |
 | [2736-maximum-sum-queries](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/2736-maximum-sum-queries) |
 ## String
 |  |
@@ -818,6 +819,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0960-delete-columns-to-make-sorted-iii](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0960-delete-columns-to-make-sorted-iii) |
 | [0968-binary-tree-cameras](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0968-binary-tree-cameras) |
 | [0978-longest-turbulent-subarray](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0978-longest-turbulent-subarray) |
+| [0983-minimum-cost-for-tickets](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0983-minimum-cost-for-tickets) |
 ## Knapsack Problem
 |  |
 | ------- |
