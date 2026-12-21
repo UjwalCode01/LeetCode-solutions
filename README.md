@@ -388,6 +388,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0974-subarray-sums-divisible-by-k](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0974-subarray-sums-divisible-by-k) |
 | [0978-longest-turbulent-subarray](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0978-longest-turbulent-subarray) |
 | [0980-unique-paths-iii](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0980-unique-paths-iii) |
+| [0982-triples-with-bitwise-and-equal-to-zero](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0982-triples-with-bitwise-and-equal-to-zero) |
 | [2736-maximum-sum-queries](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/2736-maximum-sum-queries) |
 ## String
 |  |
@@ -967,6 +968,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0898-bitwise-ors-of-subarrays](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0898-bitwise-ors-of-subarrays) |
 | [0957-prison-cells-after-n-days](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0957-prison-cells-after-n-days) |
 | [0980-unique-paths-iii](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0980-unique-paths-iii) |
+| [0982-triples-with-bitwise-and-equal-to-zero](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0982-triples-with-bitwise-and-equal-to-zero) |
 ## Hash Table
 |  |
 | ------- |
@@ -1046,6 +1048,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0966-vowel-spellchecker](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0966-vowel-spellchecker) |
 | [0970-powerful-integers](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0970-powerful-integers) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0974-subarray-sums-divisible-by-k) |
+| [0982-triples-with-bitwise-and-equal-to-zero](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0982-triples-with-bitwise-and-equal-to-zero) |
 ## Reservoir Sampling
 |  |
 | ------- |
