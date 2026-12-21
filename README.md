@@ -390,6 +390,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0980-unique-paths-iii](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0980-unique-paths-iii) |
 | [0982-triples-with-bitwise-and-equal-to-zero](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0982-triples-with-bitwise-and-equal-to-zero) |
 | [0983-minimum-cost-for-tickets](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0983-minimum-cost-for-tickets) |
+| [0985-sum-of-even-numbers-after-queries](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0985-sum-of-even-numbers-after-queries) |
 | [2736-maximum-sum-queries](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/2736-maximum-sum-queries) |
 ## String
 |  |
@@ -856,6 +857,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0885-spiral-matrix-iii](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0885-spiral-matrix-iii) |
 | [0946-validate-stack-sequences](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0946-validate-stack-sequences) |
 | [0950-reveal-cards-in-increasing-order](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0950-reveal-cards-in-increasing-order) |
+| [0985-sum-of-even-numbers-after-queries](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0985-sum-of-even-numbers-after-queries) |
 ## Stack
 |  |
 | ------- |
