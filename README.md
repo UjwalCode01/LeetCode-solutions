@@ -46,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0971-flip-binary-tree-to-match-preorder-traversal](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0971-flip-binary-tree-to-match-preorder-traversal) |
 | [0979-distribute-coins-in-binary-tree](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0979-distribute-coins-in-binary-tree) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
+| [0988-smallest-string-starting-from-leaf](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0988-smallest-string-starting-from-leaf) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -110,6 +111,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0971-flip-binary-tree-to-match-preorder-traversal](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0971-flip-binary-tree-to-match-preorder-traversal) |
 | [0979-distribute-coins-in-binary-tree](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0979-distribute-coins-in-binary-tree) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
+| [0988-smallest-string-starting-from-leaf](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0988-smallest-string-starting-from-leaf) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -198,6 +200,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0971-flip-binary-tree-to-match-preorder-traversal](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0971-flip-binary-tree-to-match-preorder-traversal) |
 | [0979-distribute-coins-in-binary-tree](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0979-distribute-coins-in-binary-tree) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
+| [0988-smallest-string-starting-from-leaf](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0988-smallest-string-starting-from-leaf) |
 ## Array
 |  |
 | ------- |
@@ -501,6 +504,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0960-delete-columns-to-make-sorted-iii](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0960-delete-columns-to-make-sorted-iii) |
 | [0966-vowel-spellchecker](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0966-vowel-spellchecker) |
 | [0972-equal-rational-numbers](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0972-equal-rational-numbers) |
+| [0988-smallest-string-starting-from-leaf](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0988-smallest-string-starting-from-leaf) |
 ## Backtracking
 |  |
 | ------- |
@@ -520,6 +524,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0949-largest-time-for-given-digits](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0949-largest-time-for-given-digits) |
 | [0967-numbers-with-same-consecutive-differences](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0967-numbers-with-same-consecutive-differences) |
 | [0980-unique-paths-iii](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0980-unique-paths-iii) |
+| [0988-smallest-string-starting-from-leaf](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0988-smallest-string-starting-from-leaf) |
 ## Trie
 |  |
 | ------- |
