@@ -406,6 +406,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0992-subarrays-with-k-different-integers](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0992-subarrays-with-k-different-integers) |
 | [0994-rotting-oranges](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0994-rotting-oranges) |
 | [0996-number-of-squareful-arrays](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0996-number-of-squareful-arrays) |
+| [0997-find-the-town-judge](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0997-find-the-town-judge) |
 | [2736-maximum-sum-queries](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/2736-maximum-sum-queries) |
 ## String
 |  |
@@ -1081,6 +1082,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [0992-subarrays-with-k-different-integers](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0992-subarrays-with-k-different-integers) |
 | [0996-number-of-squareful-arrays](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0996-number-of-squareful-arrays) |
+| [0997-find-the-town-judge](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0997-find-the-town-judge) |
 ## Reservoir Sampling
 |  |
 | ------- |
@@ -1345,6 +1347,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0913-cat-and-mouse](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0913-cat-and-mouse) |
 | [0928-minimize-malware-spread-ii](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0928-minimize-malware-spread-ii) |
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0947-most-stones-removed-with-same-row-or-column) |
+| [0997-find-the-town-judge](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0997-find-the-town-judge) |
 ## Z Algorithm
 |  |
 | ------- |
