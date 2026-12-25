@@ -411,6 +411,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0997-find-the-town-judge](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0997-find-the-town-judge) |
 | [0999-available-captures-for-rook](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0999-available-captures-for-rook) |
 | [1001-grid-illumination](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1001-grid-illumination) |
+| [1002-find-common-characters](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1002-find-common-characters) |
 | [2736-maximum-sum-queries](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/2736-maximum-sum-queries) |
 ## String
 |  |
@@ -518,6 +519,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0966-vowel-spellchecker](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0966-vowel-spellchecker) |
 | [0972-equal-rational-numbers](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0972-equal-rational-numbers) |
 | [0988-smallest-string-starting-from-leaf](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0988-smallest-string-starting-from-leaf) |
+| [1002-find-common-characters](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1002-find-common-characters) |
 ## Backtracking
 |  |
 | ------- |
@@ -1090,6 +1092,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0996-number-of-squareful-arrays](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0996-number-of-squareful-arrays) |
 | [0997-find-the-town-judge](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0997-find-the-town-judge) |
 | [1001-grid-illumination](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1001-grid-illumination) |
+| [1002-find-common-characters](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1002-find-common-characters) |
 ## Reservoir Sampling
 |  |
 | ------- |
