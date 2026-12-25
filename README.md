@@ -520,6 +520,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0972-equal-rational-numbers](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0972-equal-rational-numbers) |
 | [0988-smallest-string-starting-from-leaf](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0988-smallest-string-starting-from-leaf) |
 | [1002-find-common-characters](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1002-find-common-characters) |
+| [1003-check-if-word-is-valid-after-substitutions](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1003-check-if-word-is-valid-after-substitutions) |
 ## Backtracking
 |  |
 | ------- |
@@ -921,6 +922,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [0936-stamping-the-sequence](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0936-stamping-the-sequence) |
 | [0946-validate-stack-sequences](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0946-validate-stack-sequences) |
+| [1003-check-if-word-is-valid-after-substitutions](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1003-check-if-word-is-valid-after-substitutions) |
 | [2736-maximum-sum-queries](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/2736-maximum-sum-queries) |
 ## Greedy
 |  |
