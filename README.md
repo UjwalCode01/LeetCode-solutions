@@ -414,6 +414,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1002-find-common-characters](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1002-find-common-characters) |
 | [1004-max-consecutive-ones-iii](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1004-max-consecutive-ones-iii) |
 | [1005-maximize-sum-of-array-after-k-negations](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1005-maximize-sum-of-array-after-k-negations) |
+| [1007-minimum-domino-rotations-for-equal-row](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1007-minimum-domino-rotations-for-equal-row) |
 | [2736-maximum-sum-queries](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/2736-maximum-sum-queries) |
 ## String
 |  |
@@ -968,6 +969,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0969-pancake-sorting](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0969-pancake-sorting) |
 | [0991-broken-calculator](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0991-broken-calculator) |
 | [1005-maximize-sum-of-array-after-k-negations](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1005-maximize-sum-of-array-after-k-negations) |
+| [1007-minimum-domino-rotations-for-equal-row](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1007-minimum-domino-rotations-for-equal-row) |
 ## Monotonic Stack
 |  |
 | ------- |
