@@ -776,6 +776,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0972-equal-rational-numbers](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0972-equal-rational-numbers) |
 | [0991-broken-calculator](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0991-broken-calculator) |
 | [0996-number-of-squareful-arrays](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0996-number-of-squareful-arrays) |
+| [1006-clumsy-factorial](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1006-clumsy-factorial) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -895,6 +896,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0950-reveal-cards-in-increasing-order](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0950-reveal-cards-in-increasing-order) |
 | [0985-sum-of-even-numbers-after-queries](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0985-sum-of-even-numbers-after-queries) |
 | [0999-available-captures-for-rook](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0999-available-captures-for-rook) |
+| [1006-clumsy-factorial](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1006-clumsy-factorial) |
 ## Stack
 |  |
 | ------- |
@@ -927,6 +929,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0936-stamping-the-sequence](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0936-stamping-the-sequence) |
 | [0946-validate-stack-sequences](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0946-validate-stack-sequences) |
 | [1003-check-if-word-is-valid-after-substitutions](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1003-check-if-word-is-valid-after-substitutions) |
+| [1006-clumsy-factorial](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1006-clumsy-factorial) |
 | [2736-maximum-sum-queries](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/2736-maximum-sum-queries) |
 ## Greedy
 |  |
