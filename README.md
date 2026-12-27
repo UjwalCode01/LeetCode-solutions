@@ -1024,6 +1024,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0980-unique-paths-iii](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0980-unique-paths-iii) |
 | [0982-triples-with-bitwise-and-equal-to-zero](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0982-triples-with-bitwise-and-equal-to-zero) |
 | [0996-number-of-squareful-arrays](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0996-number-of-squareful-arrays) |
+| [1009-complement-of-base-10-integer](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1009-complement-of-base-10-integer) |
 ## Hash Table
 |  |
 | ------- |
