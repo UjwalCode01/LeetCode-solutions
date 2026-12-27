@@ -784,6 +784,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0991-broken-calculator](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0991-broken-calculator) |
 | [0996-number-of-squareful-arrays](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0996-number-of-squareful-arrays) |
 | [1006-clumsy-factorial](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1006-clumsy-factorial) |
+| [1012-numbers-with-repeated-digits](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1012-numbers-with-repeated-digits) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -865,6 +866,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0978-longest-turbulent-subarray](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0978-longest-turbulent-subarray) |
 | [0983-minimum-cost-for-tickets](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0983-minimum-cost-for-tickets) |
 | [0996-number-of-squareful-arrays](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0996-number-of-squareful-arrays) |
+| [1012-numbers-with-repeated-digits](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1012-numbers-with-repeated-digits) |
 ## Knapsack Problem
 |  |
 | ------- |
