@@ -787,6 +787,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0996-number-of-squareful-arrays](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0996-number-of-squareful-arrays) |
 | [1006-clumsy-factorial](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1006-clumsy-factorial) |
 | [1012-numbers-with-repeated-digits](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1012-numbers-with-repeated-digits) |
+| [1015-smallest-integer-divisible-by-k](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1015-smallest-integer-divisible-by-k) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -1121,6 +1122,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1001-grid-illumination](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1001-grid-illumination) |
 | [1002-find-common-characters](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1002-find-common-characters) |
 | [1010-pairs-of-songs-with-total-durations-divisible-by-60](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1010-pairs-of-songs-with-total-durations-divisible-by-60) |
+| [1015-smallest-integer-divisible-by-k](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1015-smallest-integer-divisible-by-k) |
 ## Reservoir Sampling
 |  |
 | ------- |
@@ -1615,6 +1617,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0287-find-the-duplicate-number](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0287-find-the-duplicate-number) |
 | [0523-continuous-subarray-sum](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0523-continuous-subarray-sum) |
 | [0961-n-repeated-element-in-size-2n-array](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0961-n-repeated-element-in-size-2n-array) |
+| [1015-smallest-integer-divisible-by-k](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1015-smallest-integer-divisible-by-k) |
 ## Eulerian Circuit
 |  |
 | ------- |
