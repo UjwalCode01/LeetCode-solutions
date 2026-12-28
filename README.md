@@ -421,6 +421,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1010-pairs-of-songs-with-total-durations-divisible-by-60](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1010-pairs-of-songs-with-total-durations-divisible-by-60) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1013-partition-array-into-three-parts-with-equal-sum](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1013-partition-array-into-three-parts-with-equal-sum) |
+| [1014-best-sightseeing-pair](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1014-best-sightseeing-pair) |
 | [2736-maximum-sum-queries](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/2736-maximum-sum-queries) |
 ## String
 |  |
@@ -868,6 +869,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0983-minimum-cost-for-tickets](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0983-minimum-cost-for-tickets) |
 | [0996-number-of-squareful-arrays](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0996-number-of-squareful-arrays) |
 | [1012-numbers-with-repeated-digits](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1012-numbers-with-repeated-digits) |
+| [1014-best-sightseeing-pair](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1014-best-sightseeing-pair) |
 ## Knapsack Problem
 |  |
 | ------- |
