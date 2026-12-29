@@ -422,6 +422,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1013-partition-array-into-three-parts-with-equal-sum](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1013-partition-array-into-three-parts-with-equal-sum) |
 | [1014-best-sightseeing-pair](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1014-best-sightseeing-pair) |
+| [1018-binary-prefix-divisible-by-5](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1018-binary-prefix-divisible-by-5) |
 | [2736-maximum-sum-queries](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/2736-maximum-sum-queries) |
 ## String
 |  |
@@ -1036,6 +1037,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0982-triples-with-bitwise-and-equal-to-zero](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0982-triples-with-bitwise-and-equal-to-zero) |
 | [0996-number-of-squareful-arrays](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0996-number-of-squareful-arrays) |
 | [1009-complement-of-base-10-integer](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1009-complement-of-base-10-integer) |
+| [1018-binary-prefix-divisible-by-5](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1018-binary-prefix-divisible-by-5) |
 ## Hash Table
 |  |
 | ------- |
