@@ -431,6 +431,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1019-next-greater-node-in-linked-list](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1019-next-greater-node-in-linked-list) |
 | [1020-number-of-enclaves](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1020-number-of-enclaves) |
 | [1023-camelcase-matching](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1023-camelcase-matching) |
+| [1024-video-stitching](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1024-video-stitching) |
 | [2736-maximum-sum-queries](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/2736-maximum-sum-queries) |
 ## String
 |  |
@@ -885,6 +886,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0996-number-of-squareful-arrays](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0996-number-of-squareful-arrays) |
 | [1012-numbers-with-repeated-digits](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1012-numbers-with-repeated-digits) |
 | [1014-best-sightseeing-pair](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1014-best-sightseeing-pair) |
+| [1024-video-stitching](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1024-video-stitching) |
 ## Knapsack Problem
 |  |
 | ------- |
@@ -1000,6 +1002,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1005-maximize-sum-of-array-after-k-negations](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1005-maximize-sum-of-array-after-k-negations) |
 | [1007-minimum-domino-rotations-for-equal-row](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1007-minimum-domino-rotations-for-equal-row) |
 | [1013-partition-array-into-three-parts-with-equal-sum](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1013-partition-array-into-three-parts-with-equal-sum) |
+| [1024-video-stitching](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1024-video-stitching) |
 ## Monotonic Stack
 |  |
 | ------- |
