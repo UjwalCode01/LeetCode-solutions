@@ -435,6 +435,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1020-number-of-enclaves](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1020-number-of-enclaves) |
 | [1023-camelcase-matching](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1023-camelcase-matching) |
 | [1024-video-stitching](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1024-video-stitching) |
+| [1027-longest-arithmetic-subsequence](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1027-longest-arithmetic-subsequence) |
 | [2736-maximum-sum-queries](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/2736-maximum-sum-queries) |
 ## String
 |  |
@@ -702,6 +703,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0911-online-election](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0911-online-election) |
 | [1004-max-consecutive-ones-iii](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1004-max-consecutive-ones-iii) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1011-capacity-to-ship-packages-within-d-days) |
+| [1027-longest-arithmetic-subsequence](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1027-longest-arithmetic-subsequence) |
 | [2736-maximum-sum-queries](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/2736-maximum-sum-queries) |
 ## Divide and Conquer
 |  |
@@ -892,6 +894,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1014-best-sightseeing-pair](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1014-best-sightseeing-pair) |
 | [1024-video-stitching](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1024-video-stitching) |
 | [1025-divisor-game](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1025-divisor-game) |
+| [1027-longest-arithmetic-subsequence](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1027-longest-arithmetic-subsequence) |
 ## Knapsack Problem
 |  |
 | ------- |
@@ -1149,6 +1152,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1002-find-common-characters](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1002-find-common-characters) |
 | [1010-pairs-of-songs-with-total-durations-divisible-by-60](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1010-pairs-of-songs-with-total-durations-divisible-by-60) |
 | [1015-smallest-integer-divisible-by-k](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1015-smallest-integer-divisible-by-k) |
+| [1027-longest-arithmetic-subsequence](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1027-longest-arithmetic-subsequence) |
 ## Reservoir Sampling
 |  |
 | ------- |
