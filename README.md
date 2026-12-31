@@ -440,6 +440,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1024-video-stitching](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1024-video-stitching) |
 | [1027-longest-arithmetic-subsequence](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1027-longest-arithmetic-subsequence) |
 | [1029-two-city-scheduling](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1029-two-city-scheduling) |
+| [1030-matrix-cells-in-distance-order](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1030-matrix-cells-in-distance-order) |
 | [2736-maximum-sum-queries](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/2736-maximum-sum-queries) |
 ## String
 |  |
@@ -619,6 +620,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0994-rotting-oranges](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0994-rotting-oranges) |
 | [0999-available-captures-for-rook](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0999-available-captures-for-rook) |
 | [1020-number-of-enclaves](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1020-number-of-enclaves) |
+| [1030-matrix-cells-in-distance-order](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1030-matrix-cells-in-distance-order) |
 ## Queue
 |  |
 | ------- |
@@ -814,6 +816,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1015-smallest-integer-divisible-by-k](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1015-smallest-integer-divisible-by-k) |
 | [1017-convert-to-base-2](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1017-convert-to-base-2) |
 | [1025-divisor-game](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1025-divisor-game) |
+| [1030-matrix-cells-in-distance-order](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1030-matrix-cells-in-distance-order) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -1299,6 +1302,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0892-surface-area-of-3d-shapes](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0892-surface-area-of-3d-shapes) |
 | [0939-minimum-area-rectangle](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0939-minimum-area-rectangle) |
 | [0963-minimum-area-rectangle-ii](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0963-minimum-area-rectangle-ii) |
+| [1030-matrix-cells-in-distance-order](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1030-matrix-cells-in-distance-order) |
 ## Sorting
 |  |
 | ------- |
@@ -1354,6 +1358,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1005-maximize-sum-of-array-after-k-negations](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1005-maximize-sum-of-array-after-k-negations) |
 | [1029-two-city-scheduling](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1029-two-city-scheduling) |
+| [1030-matrix-cells-in-distance-order](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1030-matrix-cells-in-distance-order) |
 | [2736-maximum-sum-queries](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/2736-maximum-sum-queries) |
 ## Counting
 |  |
