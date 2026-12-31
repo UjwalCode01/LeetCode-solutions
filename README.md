@@ -441,6 +441,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1027-longest-arithmetic-subsequence](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1027-longest-arithmetic-subsequence) |
 | [1029-two-city-scheduling](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1029-two-city-scheduling) |
 | [1030-matrix-cells-in-distance-order](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1030-matrix-cells-in-distance-order) |
+| [1032-stream-of-characters](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1032-stream-of-characters) |
 | [2736-maximum-sum-queries](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/2736-maximum-sum-queries) |
 ## String
 |  |
@@ -553,6 +554,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1021-remove-outermost-parentheses](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1021-remove-outermost-parentheses) |
 | [1023-camelcase-matching](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1023-camelcase-matching) |
 | [1028-recover-a-tree-from-preorder-traversal](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1028-recover-a-tree-from-preorder-traversal) |
+| [1032-stream-of-characters](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1032-stream-of-characters) |
 ## Backtracking
 |  |
 | ------- |
@@ -585,6 +587,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0792-number-of-matching-subsequences](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0792-number-of-matching-subsequences) |
 | [0820-short-encoding-of-words](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0820-short-encoding-of-words) |
 | [1023-camelcase-matching](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1023-camelcase-matching) |
+| [1032-stream-of-characters](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1032-stream-of-characters) |
 ## Matrix
 |  |
 | ------- |
@@ -1561,6 +1564,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0911-online-election](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0911-online-election) |
 | [0919-complete-binary-tree-inserter](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0919-complete-binary-tree-inserter) |
 | [0933-number-of-recent-calls](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0933-number-of-recent-calls) |
+| [1032-stream-of-characters](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1032-stream-of-characters) |
 ## Bitmask
 |  |
 | ------- |
@@ -1632,6 +1636,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0703-kth-largest-element-in-a-stream](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0703-kth-largest-element-in-a-stream) |
 | [0901-online-stock-span](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0901-online-stock-span) |
 | [0933-number-of-recent-calls](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0933-number-of-recent-calls) |
+| [1032-stream-of-characters](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1032-stream-of-characters) |
 ## Bézout's Lemma
 |  |
 | ------- |
@@ -1827,4 +1832,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1029-two-city-scheduling](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1029-two-city-scheduling) |
+## Aho–Corasick Algorithm
+|  |
+| ------- |
+| [1032-stream-of-characters](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1032-stream-of-characters) |
 <!---LeetCode Topics End-->
