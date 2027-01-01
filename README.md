@@ -445,6 +445,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1030-matrix-cells-in-distance-order](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1030-matrix-cells-in-distance-order) |
 | [1032-stream-of-characters](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1032-stream-of-characters) |
 | [1034-coloring-a-border](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1034-coloring-a-border) |
+| [1035-uncrossed-lines](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1035-uncrossed-lines) |
 | [2736-maximum-sum-queries](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/2736-maximum-sum-queries) |
 ## String
 |  |
@@ -911,6 +912,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1024-video-stitching](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1024-video-stitching) |
 | [1025-divisor-game](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1025-divisor-game) |
 | [1027-longest-arithmetic-subsequence](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1027-longest-arithmetic-subsequence) |
+| [1035-uncrossed-lines](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1035-uncrossed-lines) |
 ## Knapsack Problem
 |  |
 | ------- |
@@ -1406,6 +1408,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0583-delete-operation-for-two-strings](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0583-delete-operation-for-two-strings) |
+| [1035-uncrossed-lines](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1035-uncrossed-lines) |
 ## Union-Find
 |  |
 | ------- |
