@@ -124,6 +124,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1026-maximum-difference-between-node-and-ancestor](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1026-maximum-difference-between-node-and-ancestor) |
 | [1028-recover-a-tree-from-preorder-traversal](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1028-recover-a-tree-from-preorder-traversal) |
 | [1034-coloring-a-border](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1034-coloring-a-border) |
+| [1036-escape-a-large-maze](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1036-escape-a-large-maze) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -175,6 +176,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0994-rotting-oranges](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1020-number-of-enclaves) |
 | [1034-coloring-a-border](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1034-coloring-a-border) |
+| [1036-escape-a-large-maze](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1036-escape-a-large-maze) |
 ## Binary Tree
 |  |
 | ------- |
@@ -446,6 +448,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1032-stream-of-characters](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1032-stream-of-characters) |
 | [1034-coloring-a-border](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1034-coloring-a-border) |
 | [1035-uncrossed-lines](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1035-uncrossed-lines) |
+| [1036-escape-a-large-maze](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1036-escape-a-large-maze) |
 | [2736-maximum-sum-queries](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/2736-maximum-sum-queries) |
 ## String
 |  |
@@ -1172,6 +1175,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1010-pairs-of-songs-with-total-durations-divisible-by-60](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1010-pairs-of-songs-with-total-durations-divisible-by-60) |
 | [1015-smallest-integer-divisible-by-k](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1015-smallest-integer-divisible-by-k) |
 | [1027-longest-arithmetic-subsequence](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1027-longest-arithmetic-subsequence) |
+| [1036-escape-a-large-maze](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1036-escape-a-large-maze) |
 ## Reservoir Sampling
 |  |
 | ------- |
@@ -1845,4 +1849,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1032-stream-of-characters](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1032-stream-of-characters) |
+## Bidirectional Search
+|  |
+| ------- |
+| [1036-escape-a-large-maze](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1036-escape-a-large-maze) |
 <!---LeetCode Topics End-->
