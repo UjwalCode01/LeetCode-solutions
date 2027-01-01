@@ -123,6 +123,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1022-sum-of-root-to-leaf-binary-numbers](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1022-sum-of-root-to-leaf-binary-numbers) |
 | [1026-maximum-difference-between-node-and-ancestor](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1026-maximum-difference-between-node-and-ancestor) |
 | [1028-recover-a-tree-from-preorder-traversal](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1028-recover-a-tree-from-preorder-traversal) |
+| [1034-coloring-a-border](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1034-coloring-a-border) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -173,6 +174,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0993-cousins-in-binary-tree](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0993-cousins-in-binary-tree) |
 | [0994-rotting-oranges](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1020-number-of-enclaves) |
+| [1034-coloring-a-border](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1034-coloring-a-border) |
 ## Binary Tree
 |  |
 | ------- |
@@ -442,6 +444,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1029-two-city-scheduling](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1029-two-city-scheduling) |
 | [1030-matrix-cells-in-distance-order](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1030-matrix-cells-in-distance-order) |
 | [1032-stream-of-characters](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1032-stream-of-characters) |
+| [1034-coloring-a-border](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1034-coloring-a-border) |
 | [2736-maximum-sum-queries](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/2736-maximum-sum-queries) |
 ## String
 |  |
@@ -624,6 +627,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0999-available-captures-for-rook](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0999-available-captures-for-rook) |
 | [1020-number-of-enclaves](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1020-number-of-enclaves) |
 | [1030-matrix-cells-in-distance-order](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1030-matrix-cells-in-distance-order) |
+| [1034-coloring-a-border](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1034-coloring-a-border) |
 ## Queue
 |  |
 | ------- |
