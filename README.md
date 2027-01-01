@@ -820,6 +820,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1017-convert-to-base-2](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1017-convert-to-base-2) |
 | [1025-divisor-game](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1025-divisor-game) |
 | [1030-matrix-cells-in-distance-order](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1030-matrix-cells-in-distance-order) |
+| [1033-moving-stones-until-consecutive](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1033-moving-stones-until-consecutive) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -1629,6 +1630,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0319-bulb-switcher](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0319-bulb-switcher) |
 | [0810-chalkboard-xor-game](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0810-chalkboard-xor-game) |
 | [1025-divisor-game](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1025-divisor-game) |
+| [1033-moving-stones-until-consecutive](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1033-moving-stones-until-consecutive) |
 ## Data Stream
 |  |
 | ------- |
