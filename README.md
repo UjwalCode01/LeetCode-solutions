@@ -449,6 +449,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1034-coloring-a-border](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1034-coloring-a-border) |
 | [1035-uncrossed-lines](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1035-uncrossed-lines) |
 | [1036-escape-a-large-maze](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1036-escape-a-large-maze) |
+| [1037-valid-boomerang](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1037-valid-boomerang) |
 | [2736-maximum-sum-queries](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/2736-maximum-sum-queries) |
 ## String
 |  |
@@ -829,6 +830,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1025-divisor-game](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1025-divisor-game) |
 | [1030-matrix-cells-in-distance-order](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1030-matrix-cells-in-distance-order) |
 | [1033-moving-stones-until-consecutive](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1033-moving-stones-until-consecutive) |
+| [1037-valid-boomerang](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1037-valid-boomerang) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -1317,6 +1319,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0939-minimum-area-rectangle](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0939-minimum-area-rectangle) |
 | [0963-minimum-area-rectangle-ii](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0963-minimum-area-rectangle-ii) |
 | [1030-matrix-cells-in-distance-order](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1030-matrix-cells-in-distance-order) |
+| [1037-valid-boomerang](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1037-valid-boomerang) |
 ## Sorting
 |  |
 | ------- |
