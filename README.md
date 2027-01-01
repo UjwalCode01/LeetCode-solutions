@@ -53,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1022-sum-of-root-to-leaf-binary-numbers](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1022-sum-of-root-to-leaf-binary-numbers) |
 | [1026-maximum-difference-between-node-and-ancestor](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1026-maximum-difference-between-node-and-ancestor) |
 | [1028-recover-a-tree-from-preorder-traversal](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1028-recover-a-tree-from-preorder-traversal) |
+| [1038-binary-search-tree-to-greater-sum-tree](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1038-binary-search-tree-to-greater-sum-tree) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -125,6 +126,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1028-recover-a-tree-from-preorder-traversal](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1028-recover-a-tree-from-preorder-traversal) |
 | [1034-coloring-a-border](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1034-coloring-a-border) |
 | [1036-escape-a-large-maze](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1036-escape-a-large-maze) |
+| [1038-binary-search-tree-to-greater-sum-tree](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1038-binary-search-tree-to-greater-sum-tree) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -225,6 +227,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1022-sum-of-root-to-leaf-binary-numbers](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1022-sum-of-root-to-leaf-binary-numbers) |
 | [1026-maximum-difference-between-node-and-ancestor](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1026-maximum-difference-between-node-and-ancestor) |
 | [1028-recover-a-tree-from-preorder-traversal](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1028-recover-a-tree-from-preorder-traversal) |
+| [1038-binary-search-tree-to-greater-sum-tree](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1038-binary-search-tree-to-greater-sum-tree) |
 ## Array
 |  |
 | ------- |
@@ -1528,6 +1531,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0897-increasing-order-search-tree](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0897-increasing-order-search-tree) |
 | [0938-range-sum-of-bst](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0938-range-sum-of-bst) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
+| [1038-binary-search-tree-to-greater-sum-tree](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1038-binary-search-tree-to-greater-sum-tree) |
 ## Binary Indexed Tree
 |  |
 | ------- |
