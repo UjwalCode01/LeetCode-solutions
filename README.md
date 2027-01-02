@@ -453,6 +453,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1035-uncrossed-lines](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1035-uncrossed-lines) |
 | [1036-escape-a-large-maze](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1036-escape-a-large-maze) |
 | [1037-valid-boomerang](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1037-valid-boomerang) |
+| [1039-minimum-score-triangulation-of-polygon](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1039-minimum-score-triangulation-of-polygon) |
 | [2736-maximum-sum-queries](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/2736-maximum-sum-queries) |
 ## String
 |  |
@@ -921,6 +922,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1025-divisor-game](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1025-divisor-game) |
 | [1027-longest-arithmetic-subsequence](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1027-longest-arithmetic-subsequence) |
 | [1035-uncrossed-lines](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1035-uncrossed-lines) |
+| [1039-minimum-score-triangulation-of-polygon](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1039-minimum-score-triangulation-of-polygon) |
 ## Knapsack Problem
 |  |
 | ------- |
@@ -1860,4 +1862,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1036-escape-a-large-maze](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1036-escape-a-large-maze) |
+## Triangulation
+|  |
+| ------- |
+| [1039-minimum-score-triangulation-of-polygon](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1039-minimum-score-triangulation-of-polygon) |
+## Polygons
+|  |
+| ------- |
+| [1039-minimum-score-triangulation-of-polygon](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1039-minimum-score-triangulation-of-polygon) |
 <!---LeetCode Topics End-->
