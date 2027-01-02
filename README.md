@@ -454,6 +454,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1036-escape-a-large-maze](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1036-escape-a-large-maze) |
 | [1037-valid-boomerang](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1037-valid-boomerang) |
 | [1039-minimum-score-triangulation-of-polygon](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1039-minimum-score-triangulation-of-polygon) |
+| [1040-moving-stones-until-consecutive-ii](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1040-moving-stones-until-consecutive-ii) |
 | [2736-maximum-sum-queries](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/2736-maximum-sum-queries) |
 ## String
 |  |
@@ -662,6 +663,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0978-longest-turbulent-subarray](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0978-longest-turbulent-subarray) |
 | [0992-subarrays-with-k-different-integers](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/0992-subarrays-with-k-different-integers) |
 | [1004-max-consecutive-ones-iii](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1004-max-consecutive-ones-iii) |
+| [1040-moving-stones-until-consecutive-ii](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1040-moving-stones-until-consecutive-ii) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -835,6 +837,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1030-matrix-cells-in-distance-order](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1030-matrix-cells-in-distance-order) |
 | [1033-moving-stones-until-consecutive](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1033-moving-stones-until-consecutive) |
 | [1037-valid-boomerang](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1037-valid-boomerang) |
+| [1040-moving-stones-until-consecutive-ii](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1040-moving-stones-until-consecutive-ii) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -1381,6 +1384,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1005-maximize-sum-of-array-after-k-negations](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1005-maximize-sum-of-array-after-k-negations) |
 | [1029-two-city-scheduling](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1029-two-city-scheduling) |
 | [1030-matrix-cells-in-distance-order](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1030-matrix-cells-in-distance-order) |
+| [1040-moving-stones-until-consecutive-ii](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/1040-moving-stones-until-consecutive-ii) |
 | [2736-maximum-sum-queries](https://github.com/UjwalCode01/LeetCode-solutions/tree/master/2736-maximum-sum-queries) |
 ## Counting
 |  |
